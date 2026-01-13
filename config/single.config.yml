@@ -1,0 +1,15 @@
+server: "hub.browserstack.com"
+user: "BROWSERSTACK_USERNAME"
+key: "BROWSERSTACK_ACCESS_KEY"
+
+common_caps:
+  "build": "Camera_Injection_Build"
+  "name": "BStack single test"
+  "browserstack.debug": true
+
+browser_caps:
+  -
+    "browser": "chrome"
+    "browser_version": "latest"
+    "os": "Windows"
+    "os_version": "10"
